@@ -417,24 +417,29 @@ nav a:hover{
 .contact-form button:hover{
     background:var(--color-secondary);
 }
-<section id="contact" class="contact-section">
+/* Footer */
+footer{
+    background:var(--color-dark);
+    color:white;
 
-        <div class="container">
+    text-align:center;
 
-            <h2>Contact Me</h2>
+    padding:40px 20px;
+}
 
-            <form class="contact-form">
+.social-links{
+    margin-top:15px;
 
-                <input type="text" placeholder="Your Name" required>
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
 
-                <input type="email" placeholder="Your Email" required>
+.social-links a{
+    color:white;
+    text-decoration:none;
+}
 
-                <textarea placeholder="Your Message" rows="6" required></textarea>
-
-                <button type="submit">Send Message</button>
-
-            </form>
-
-        </div>
-
-    </section>
+.social-links a:hover{
+    color:var(--color-primary);
+}
