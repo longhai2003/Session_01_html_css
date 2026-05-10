@@ -124,3 +124,65 @@ nav a:hover{
     transform:scale(1.05);
     box-shadow:0 5px 15px rgba(0,0,0,0.2);
 }
+/* About */
+.about-section{
+    padding:100px 0;
+    background:#f8fafc;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:3rem;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    max-width:300px;
+    border-radius:50%;
+    display:block;
+    margin:auto;
+}
+
+.about-content h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.lead{
+    font-size:1.25rem;
+    font-weight:300;
+    margin-bottom:20px;
+}
+/* About */
+.about-section{
+    padding:100px 0;
+    background:#f8fafc;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:3rem;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    max-width:300px;
+    border-radius:50%;
+    display:block;
+    margin:auto;
+}
+
+.about-content h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.lead{
+    font-size:1.25rem;
+    font-weight:300;
+    margin-bottom:20px;
+}
